@@ -1,0 +1,12 @@
+.why-sec { padding: 6rem 0; background: var(--white); }
+.why-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.25rem; margin-top: 2.5rem; }
+.why-card { background: var(--white); border: 1.5px solid var(--border); border-radius: var(--radius); padding: 2rem; box-shadow: var(--shadow-xs); transition: all 0.3s; position: relative; overflow: hidden; }
+.why-card:hover { border-color: var(--steel-light); transform: translateY(-4px); box-shadow: var(--shadow-md); }
+.why-card:hover .why-underline { width: 32px; }
+.why-icon-circle { width: 56px; height: 56px; border-radius: 50%; background: var(--steel-pale); display: flex; align-items: center; justify-content: center; margin-bottom: 1rem; }
+.why-icon-circle svg { width: 24px; height: 24px; color: var(--steel); }
+.why-underline { width: 0; height: 3px; background: var(--red); border-radius: 2px; margin-bottom: 0.85rem; transition: width 0.3s var(--ease); }
+.why-title { font-family: var(--font-display); font-weight: 700; font-size: 1rem; color: var(--ink); margin-bottom: 0.4rem; }
+.why-desc { font-family: var(--font-body); font-size: 0.82rem; color: var(--ink-light); line-height: 1.65; }
+@media (max-width: 1024px) { .why-grid { grid-template-columns: repeat(2,1fr); } }
+@media (max-width: 768px) { .why-grid { grid-template-columns: 1fr; } }

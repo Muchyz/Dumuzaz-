@@ -1,0 +1,269 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+/* ── Section ─────────────────────────────────────────── */
+.testi-sec {
+  padding: 6rem 0;
+  background: #f8f9fc;
+  position: relative;
+  overflow: hidden;
+}
+
+.testi-bg {
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle, #e2e8f0 1px, transparent 1px);
+  background-size: 28px 28px;
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+/* ── Header ──────────────────────────────────────────── */
+.testi-header {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-bottom: 0.5rem;
+}
+
+.testi-subhead {
+  font-family: 'DM Sans', var(--font-body, sans-serif);
+  font-size: 0.92rem;
+  color: #64748b;
+  margin-top: 0.35rem;
+  margin-bottom: 1.5rem;
+}
+
+/* ── Rating summary ──────────────────────────────────── */
+.testi-summary {
+  margin-bottom: 0.5rem;
+}
+
+.testi-rating-big {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: #fff;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 50px;
+  padding: 0.5rem 1.1rem 0.5rem 0.75rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.rating-num {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #0f172a;
+  line-height: 1;
+}
+
+.rating-stars-row {
+  display: flex;
+  gap: 1px;
+}
+
+.rating-stars-row .star-svg {
+  width: 14px;
+  height: 14px;
+  color: #f59e0b;
+}
+
+.rating-count {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.75rem;
+  color: #94a3b8;
+  font-weight: 500;
+}
+
+/* ── Grid ────────────────────────────────────────────── */
+.testi-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+  margin-top: 2.25rem;
+  position: relative;
+  z-index: 1;
+}
+
+/* ── Card ────────────────────────────────────────────── */
+.tcard {
+  background: #fff;
+  border: 1.5px solid #e8edf5;
+  border-radius: 16px;
+  padding: 1.75rem;
+  box-shadow: 0 2px 12px rgba(15,23,42,0.05);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.tcard::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #1d4ed8, #3b82f6);
+  opacity: 0;
+  transition: opacity 0.25s;
+}
+
+.tcard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 40px rgba(15,23,42,0.1);
+  border-color: #c7d7f5;
+}
+
+.tcard:hover::before {
+  opacity: 1;
+}
+
+/* ── Card top row ────────────────────────────────────── */
+.tcard-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.tcard-quote-ico {
+  width: 28px;
+  height: 28px;
+  color: #dbeafe;
+  flex-shrink: 0;
+}
+
+.tcard-stars {
+  display: flex;
+  gap: 2px;
+}
+
+.star-svg {
+  width: 13px;
+  height: 13px;
+  color: #f59e0b;
+}
+
+/* ── Card text ───────────────────────────────────────── */
+.tcard-text {
+  font-family: 'Lora', Georgia, serif;
+  font-style: italic;
+  font-size: 0.93rem;
+  color: #334155;
+  line-height: 1.85;
+  flex: 1;
+  margin: 0;
+  position: relative;
+}
+
+/* ── Card footer ─────────────────────────────────────── */
+.tcard-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-top: 1rem;
+  border-top: 1px solid #f1f5f9;
+}
+
+.tcard-auth {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  min-width: 0;
+}
+
+.tcard-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #1d4ed8, #3b82f6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 2px 8px rgba(29,78,216,0.25);
+}
+
+.tcard-init {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: 0.01em;
+}
+
+.tcard-info {
+  min-width: 0;
+}
+
+.tcard-name {
+  font-family: 'DM Sans', var(--font-body, sans-serif);
+  font-weight: 700;
+  font-size: 0.88rem;
+  color: #0f172a;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.tcard-role {
+  font-family: 'DM Sans', var(--font-body, sans-serif);
+  font-size: 0.72rem;
+  color: #94a3b8;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  margin-top: 0.1rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ── Verified badge ──────────────────────────────────── */
+.tcard-verified {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  flex-shrink: 0;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: 50px;
+  padding: 0.2rem 0.55rem;
+}
+
+.verified-ico {
+  width: 12px;
+  height: 12px;
+  color: #16a34a;
+  flex-shrink: 0;
+}
+
+.tcard-verified span {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #16a34a;
+}
+
+/* ── Responsive ──────────────────────────────────────── */
+@media (max-width: 1024px) {
+  .testi-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .testi-sec { padding: 4rem 0; }
+  .testi-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin-top: 1.75rem;
+  }
+  .tcard { padding: 1.4rem; }
+  .testi-rating-big { flex-wrap: wrap; gap: 0.5rem; }
+}

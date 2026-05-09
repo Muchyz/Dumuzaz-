@@ -1,0 +1,18 @@
+.mpesa-sec { padding: 6rem 0; background: var(--paper); }
+.mpesa-card { background: var(--white); border-radius: 24px; box-shadow: var(--shadow-lg); padding: 4rem; display: grid; grid-template-columns: 1.1fr 1fr; gap: 4rem; align-items: center; }
+.mpesa-h2 { font-family: var(--font-display); font-size: 2.2rem; font-weight: 900; color: var(--ink); margin-bottom: 0.5rem; }
+.mpesa-sub { font-family: var(--font-body); font-size: 0.9rem; color: var(--ink-light); margin-bottom: 2rem; }
+.mpesa-steps-list { display: flex; flex-direction: column; gap: 0.55rem; }
+.mpesa-step-row { display: flex; align-items: center; gap: 0.85rem; padding: 0.6rem 0.85rem; font-family: var(--font-body); font-size: 0.83rem; color: var(--ink-mid); }
+.mpesa-n { width: 24px; height: 24px; background: var(--red); color: #fff; border-radius: 50%; font-family: var(--font-mono); font-size: 0.6rem; display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-weight: 500; }
+.mpesa-cards-col { display: flex; flex-direction: column; gap: 1rem; }
+.mpesa-info-card { background: var(--paper); border: 1.5px solid var(--border); border-radius: var(--radius); padding: 1.5rem; text-align: center; }
+.mpesa-info-lbl { font-family: var(--font-mono); font-size: 0.58rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ink-light); margin-bottom: 0.4rem; }
+.mpesa-info-val { font-family: var(--font-display); font-size: 1.8rem; font-weight: 900; color: var(--steel); }
+.mpesa-info-mono { font-family: var(--font-mono); font-size: 1.1rem; font-weight: 500; color: var(--steel-2); }
+.mpesa-bank-note { background: var(--gold-light); border-radius: var(--radius-sm); padding: 0.9rem 1rem; font-family: var(--font-body); font-size: 0.78rem; color: var(--ink-mid); }
+.mpesa-bank-note strong { color: var(--gold); }
+.btn-steel { background: var(--steel); color: #fff; font-family: var(--font-body); font-weight: 700; font-size: 0.85rem; padding: 0.8rem 1.75rem; border: none; border-radius: 50px; cursor: pointer; transition: all 0.2s; display: inline-flex; align-items: center; gap: 0.4rem; }
+.btn-steel:hover { background: var(--steel-2); transform: translateY(-1px); }
+@media (max-width: 1024px) { .mpesa-card { grid-template-columns: 1fr; gap: 2rem; } }
+@media (max-width: 768px) { .mpesa-card { padding: 2rem 1.25rem; } }

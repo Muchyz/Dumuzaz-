@@ -1,0 +1,4 @@
+.marquee-strip { height: 48px; background: var(--steel); overflow: hidden; display: flex; align-items: center; }
+.marquee-inner { display: flex; white-space: nowrap; animation: marquee 30s linear infinite; }
+.marquee-txt { font-family: var(--font-mono); font-size: 0.7rem; font-weight: 400; letter-spacing: 0.15em; color: rgba(255,255,255,0.8); }
+@keyframes marquee { 0%{transform:translateX(0)} 100%{transform:translateX(-50%)} }
